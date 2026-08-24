@@ -1,7 +1,7 @@
 # jakes-chaos-lab
 Welcome to my chaotic shite show! This is my personal portfolio for all the tech stuff I have going on in my house!
 
-Here is a list of all the projects I am currently working on. Its a lot😂
+Here is a list of all the projects I am currently working on all at the same time. Its a lot for me😂
   1) Reviving my old Dell Venue 8 Pro with Debian
   2) Active Directory on Windows Server 2022 Standard, on my ThinkCentre M715Q
   3) Firefly III Budgeting software on a Dell Inspiron 620S
